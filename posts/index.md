@@ -5,6 +5,8 @@ _A blog for reflection.  All texts are written completely by myself. I am a Sout
 
 ## Posts
 
+[Weightlifting](https://leonomics.com/weightlifting.html) - _A surprisingly fun and athletic discipline, 2026-11-28_
+
 [A summer of sprinting](https://leonomics.com/a-summer-of-sprinting.html) - _Exploring a new discipline, 2026-09-22_
 
 [Value](https://leonomics.com/value.html) - _Where, how, when, what, why, 2026-04-08_
