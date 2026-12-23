@@ -5,6 +5,8 @@ _A blog for reflection.  All texts are written completely by myself. I am a Sout
 
 ## Posts
 
+[Range of movement](https://leonomics.com/range-of-movement.html) - Psycho-physical spaces, movements, and meaning_, 2026-12-23_
+
 [Weightlifting](https://leonomics.com/weightlifting.html) - _A surprisingly fun and athletic discipline, 2026-11-28_
 
 [A summer of sprinting](https://leonomics.com/a-summer-of-sprinting.html) - _Exploring a new discipline, 2026-09-22_
