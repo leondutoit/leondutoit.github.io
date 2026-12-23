@@ -1,0 +1,110 @@
+---
+title: "Range of movement"
+subtitle: "Psycho-physical spaces, movements, and meaning"
+date: "`r Sys.Date()`"
+output:
+    tufte::tufte_html: default
+---
+
+```{r setup, include=FALSE}
+library(tufte)
+knitr::opts_chunk$set(tidy = FALSE, cache.extra = packageVersion('tufte'))
+options(htmltools.dir.version = FALSE)
+home <- Sys.getenv("HOME")
+```
+
+Two people, in the same space perform the same movements - are they doing the same thing? Someone alone, in a forest, a mountain range, on a coastline, in a riverbed, moving in ways that are not functionally determined by the interaction of basic needs and the environment, movements that have no name, that do not fit into a story - what _are_ they doing? What do those movements mean? What are the determinants of our movements and their meanings?
+
+# Prepared and defined
+
+I'm at Bislett athletics track doing sprint drills with a friend. It is an [IAAF certified](https://worldathletics.org/about-iaaf/documents/technical-information) tartan track, made of [polyurethane](https://en.wikipedia.org/wiki/Polyurethane), perfectly flat, covered in straight lines. It is a physical space that has been imagined and constructed to facilitate athletic competition, standardised so that one can measure the difference in performance between people, over time. Sprint drills are defined by their usefulness for developing sprint mechanics - helping you move efficienly during the actual sprint. People might have different goals with their sprinting (some are aiming to win competitions professionally, others such as myself are hobbyists competing against themselves), but the physical setting, the principles, the movements themselves, and their intended application are all highly defined and mutually understood by participants.
+
+```{r echo=FALSE, out.width='80%', fig.cap = "A beautiful crisp autumn morning at Bislett"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/bislett-sun.jpeg'))
+```
+
+I'm at the climbing wall for a bouldering session. In the early days, climbing walls were minimalistic, dirty, and hardcore places frequented by _outdoor climbers_. The purpose was to train to improve outdoor climbing performance and the spaces did not cater for any other type of pursuit. Modern climbing walls are a thing unto itself. I'm willing to bet that only a small minority of people who frequent them have ever climbed outside or have any ambition of ever doing so. Indoor climbing happens in a very controlled environment: plywood walls, plastic holds, matressed floors for safety and comfort, rules for acceptable use - serious businesses. With typically colour-coded difficulty levels the most common game to play is to see if you can climb more difficult levels over time, and to do so in loose collaboration with others, sharing tips on how to solve the movement puzzles. Spray-walls deviate a litte bit from this convention and remind more of the hardcore anarchistic past.
+
+In contrast to track sprinting, climbing at a commercial wall is perhaps more open to a wider variety of narratives - for a part of the population including myself, being at the wall is primarily (but not exclusively) a means to an end, an almost necessary evil that is part of another more important process that takes place in the outdoors. Me and the person next to me might be doing the same route, doing the same movements in the same controlled space, but the reasons for doing so, and the meaning of the movement might be extremely different.
+
+```{r echo=FALSE, out.width='80%', fig.cap = "The latest iteration of the home wall at Alex's place"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/alex-wall.jpeg'))
+```
+
+Not all climbing walls are the same though. In 2020 my friend Alex decided to build a wall at home, and I went along as an investor and helper. It starts on 35 degrees and ends with a 45 degree upper section. There was a time during the covid-19 pandemic when all climbing walls in Oslo were closed, and this is what sparked Alex to build a home wall. We gradually built up our stock of climbing holds and features, and improved our wall setting skills with each iteration of the wall - every November we take down the holds, clean them and reset the wall for the winter. For the most part only Alex and I climb at the wall, with occasional visits from others. The space is prepared with attention to detail and defined by us to fit in with our climbing pursuits. It is an incredible privilege to be able to curate your movement potential in such detail and with such control. It is a multi-year, collaborative movement and spatial development project that is connected with our outdoor bolting and climbing missions (where we have bolted ~100 routes since 2020).
+
+I go for a quick cross-country ski session at Holmenkollen. Snow is a natural phenomenon, so it is tempting to view cross-country skiing as an equally natural evolution of using skiing as a means of transport way back. The truth is, however, that cross-country skiing is a highly prepared and defined activity. To begin with, and relevant to this particular session, Holmenkollen is a purpose-built track for the sport. And on this day the snow was a mix of natural snow and snow produced with snow cannons. The municipality sponsors this snow production and provides the prepping machines needed to move the artificial snow onto the tracks, to compress the snow, rake it, and make tracks for classical skiing. I haven't taken the time to investigate the material science that underlies the production of my skis or poles, but I'm sure that neither the science nor the manufacturing infrastructure involved is trivial. The back-country mountain skiing I practice is much more natural in comparison.
+
+```{r echo=FALSE, out.width='80%', fig.cap = "Clear skies above Oslo as seen from the ski tracks at Holmenkollen"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/holmenkollen.jpeg'))
+```
+
+Cross-country skiing techniques (systematic approaches to generating forward motion) are well-studied and defined. Depending on the type of skis you are using (classic, skating, or poling (yes, there are _different types_ of cross-country skis)) and depending on the terrain, there is a set of optimal techniques that you can employ. As a recreational skier the world of competitive skiing is something I only know from a spectator's perspective. Anyways, on that day at Holmenkollen I was skiing alongside many different types of practitioners: old-timers, kids, professionals, very serious leasure skiers, occasional skiers, to name a few. Although the quality, power, intensity and purpose of the movements differed from person to person, the movement followed the same general patterns as the terrain changed.
+
+The properties of the space, the equipment, and the demands of efficient biomechanics produce more-or-less predictable sequences of movements. This is true of all the examples which I mentioned in this section. The more defined the space and equipment, and the more uniform they are, the more well-defined the associated movements become. The more physically demanding well-defined movements become, and the more severe the consequences of not doing them well, the more similar the narratives of the practitioners become. Increased similarity across these dimensions lead to more "mental resonance" between practitioners - the meaning of the movements are crystalised and strengthened as practitioners align their motivations. Strong physical and mental mirroring enables creating highly cohesive psycho-social spaces where the meaning of movements are mutually understood. Prepared spaces and defined movements makes it easier to achieve this state of cohesion.
+
+# Slightly prepared and defined
+
+The level of preparation involved in outdoor climbing varies from route to route and across the disciplines. Of the three climbing disciplines which I do, trad climbing and bouldering stand out as having less preparation than sport climbing, where you fix stainless steel bolts and hangars into the rock before climbing. Some forms of climbing happen with zero preparation, but many involve some level of spatial preparation so I've decided to discuss those here.
+
+When you sport climb, you fix your rope into the wall by hooking carabiners into bolts, and clipping the rope into the carabiners. It is common practice to clear vegetation around and on the rock faces if necessary. Paths naturally emerge as traffic to the venues increase. Obviously loose, and potentially dangerous rock is deliberately broken off the wall before climbing the route. And then there is of course the small detail of adding bolts to the wall.
+
+```{r echo=FALSE, out.width='80%', fig.cap = "Crazy birch, 7b - sidepulls and underclings in an overhang leads to a slabby finish, next to a Birch tree that has adapted its shape to the rock face, a beaufitul spring day in Telemark"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/crazy-birch.jpeg'))
+```
+
+The bolting we have been doing in Telemark typically follows this process: scout a potential line from the bottom, fix a static rope from the top of the wall, rappell in to check the details, clear loose rock and vegetation on the way down, then jumar up with the drill, simulate the movement of the climb as well as possible, identify good positions to clip the rope from, drill holes in favourable positions, and screw in bolts and hangars. Taking the time to identify good bolt placements makes a huge impact on the quality of the route. I sometimes spend more than ten minutes hanging around and obsessing over where to drill a hole. The process of bolting is rewarding in itself - you're moving in beautiful spaces, getting to know the route and building up the anticipation of climbing it once it is prepared.
+
+Bouldering can involve quite minimal preparation: in the best case you just walk around, find something interesting, lay down your pads and start moving. Sometimes more work is required: for example, by brushing lichen or moss off the rock, creating a better base by moving rocks and adding sticks. By and large though, it is a quite minimalistic outdoor sport where natural rock shapes define the movement setting.
+
+```{r echo=FALSE, out.width='80%', fig.cap = "Obsolete name, 7b+ - a perfect overhang, with big moves, on amazing sandstone, in an equally perfect setting, another beautiful spring day in South Africa"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/obsolete-name.jpeg'))
+```
+
+Over time a vocabulary has emerged for describing rock features in terms of how you hold on to them while climbing: crimp, drag, pinch, sloper, layback, gaston, undercling, jug, pocket, mono. And for foot-holds: smear, edge, toe-hook, heel-hook. Climbing vocabulary also extends to the types of movements you make between different positions: deadpoint, dyno, ninja-kick, span, static, reach, slap, compress, drop-knee, knee-bar, jam, lock, stack, explode, float, swing, stab, latch. And about the features of the rock: overhang, slab, arete, face, roof, edge. This vocabulary can be used to describe the movements of doing a boulder in great and obscure detail that can be impossible to understand for someone not versed in the practice - a shared characteristic across all movement disciplines.
+
+Taken together it creates a way of relating experiences of space and movement to one another, and provides the building blocks for defining the meaning of the practice. Optimal biomechanical sequences of movements emerge in the interaction of the body and the rock. The more difficult the movements become, the fewer sequences are practical and the more standardised the movement becomes. For some boulders, there might be only one way of moving that gets you to the top. Exploring new spaces, and discovering these optimal sequences in collaboration with others are some of the most fun aspects of bouldering with others.
+
+# Unprepared and defined
+
+I forage wild edible plants in Norway from roughly April to October. It is possible to dig up fern roots and uncover frozen plants from under the snow in the cold months, but usually my focus is elsewhere then. I go on dedicated foraging walks, but the majority of my plant foraging happens in between everything else, while I'm out doing other things or going from A to B. That's the beauty of it really, that you can pratice foraging as a part of your normal life (granted, you have to be spending time outside _normally_ for that to be possible, and thankfully I do).
+
+```{r echo=FALSE, out.width='80%', fig.cap = "The beautifully spiralled leaves of a local Horseradish - one of my favourite wild edible plants"}
+knitr::include_graphics(paste0(home, '/leondutoit.github.io/posts/media/horseradish.jpeg'))
+```
+
+Plants are opportunistic and have an incredible "drive" to grow, so they'll grow just about anywhere they can. As such, you find wild edible plants "everywhere": next to the road, on the sidewalk, inside vegetable gardens, in parks, on the forest edges, inside the forests, in lakes, riverbeds, on beaches, islands and so on. I move in those spaces for other reasons already, so the only thing I have to do is have the knowledge, be attentive and have bag to keep the plants while I'm moving about. Although the plants grow in urban and natural spaces, the act of foraging does not require preparing the space at all. You walk out with your knowledge and identification skills, and take the world as a given. The movements you make to facilitate navigating these varied spaces in search of plants are quite normal: walking, crouching, bending over, reaching, grabbing and so on. Those movements, and their meaning are defined by the context of foraging.
+
+# Unprepared and undefined
+
+Now we're moving into esoteric territory. I am defining an unprepared space as a space that has not been deliberately arranged for any purpose. Many seemingly natural spaces are actually prepared or partly so, especially in and around cities. But with a bit of effort it is possible to find pleasant unprepared natural spaces. People find a variety of reasons to move in unprepared spaces, or to sit still in them: go for a walk, forage, bird watching, sit in meditation, to name a few. So defined movement in unprepared spaces is not such a foreign idea. But _undefined_ movement?
+
+Throughout this text I have been explaining what I mean with the term _defined_ by referring to examples of sports, movement disciplines, and cultural activities. What they share with one another is that the movement practices are socially understood. Sometimes detailed understanding is only possible if you are a real practitioner, but for all the examples I have been discussing, it is possible to discuss the meaning of the movements with other people. When you set about forming the raw neural intentions to move your body, the context, the physical space, and the cultural constructs provide a mental framework for understanding what you are doing and the reasons for doing so.
+
+So what does movement look like when that shared and mutually understood mental framework is absent? I think there are two cases worth considering here: 1) where the mover has no framework themselves, and 2) where the mover has a framework they developed themselves, but the framework is not shared with anyone else.
+
+One example of the first case can be seen in how children sometimes move when they are lost in thought: rolling around on the grass or on the floor, contorting their bodies this way and that, mumbling to themselves in deep play. I remember doing gymnastics routines in our garden as a child. The routines were a point of departure for initiating the movement but after a while things would loosen up, and I'd be rolling around without any purpose in mind.
+
+This year I experimented with developing my own frameworks for moving during my summer holiday. It helps to find an unprepared space, since there are fewer cultural associations attached to it. Of course you bring your own history and perceptual habits along with you, but being in an unprepared natural space helps you to discard much of your cultural baggage.
+
+One such experiment is what I call "tracing". Standing outside, you look at the world around you, for example: the horizon, mountains, rivers, rocks, trees. Then choose one of these features, reach your hands out and trace the shape in the air, almost as if you were drawing it, by moving your body. Choose a new shape, trace it. Choose a different hand, or a foot, trace the same shape differently. Incorporate the whole body into the movement. Then try to recreate the tracing movements without observing the object but instead focus the attention on what the body is doing. Then experiment with varying the intensity of the muscular activation or speed of the movement. Do this for about 10 minutes, then stop moving and return to observing the world around you again. This experiment in tracing is one way of finding new movements with a very minimalistic mental structure, and no equipment.
+
+You can imagine how something like this can be developed into a cultural practice, a form of martial arts, yoga, meditation, deep ecology contemplation or whatever you want to call it if you formalise and specify how to play the game with others. A vocabulary will emerge for discussing certain aspects. One could structure the movements somehow, rank and classify them according to different criteria, develop styles that emphasise ways of moving. Then you could start organising the spaces in which the movements are made, standardise the objects that are traced, and further control the meaning of the movements. I'm not saying that it _should_ be done, or that it is a good or bad idea, but it illustrates the path that movements take from undefined to defined, and how spaces transition from being unprepared to prepared in service of defining the meaning of movements. It is how we play together, and how we develop culture.
+
+# Expanding the range
+
+How does one move without a framework? The trivial answer is _just do it_, but it is not so easy for an adult. Undefined movement comes naturally to children, so it is clearly in our nature, but the social demands of our lives regularise our movements over time. There are good reasons for regularising movement, but it may also lead to a loss of creativity. My own explorations point me to an answer along the lines of: use natural spaces to help you expand your existing movement patterns.
+
+How does one develop a new framework for movement? If you manage to establish a new way of moving, by first delving into undefined movement, and then emerging with new definitions, you have to eventually make them shareable, or systematise them in enough detail using existing communicable mental representations (such as language). If you invent a game, you can try to invite others to play with you.
+
+Why bother? The short answer is that playing with movement and our relation to the world around us is intrinsically fun and exciting. It can lead to new insights, new cultural experssions, new meaning, new relationhips, new ways of being. It is real discovery and an opportunity for the meeting of minds.
+
+The most fundamental way to expand the range of movement is to invent new movements in new spaces, but there are other strategies for expanding the range of movement:
+
+* bring new mental frameworks to existing movements
+* do existing movements in new spaces
+* do new movement in existing spaces
+
+Some examples (some of which I have experimented with) that come to mind for me are: beach sprints, rock weighlifting, outdoor yoga, outdoor plyometrics, plyometrics in yoga, trail sprinting, urban sprinting, athletics as a mindfulness practice.
+
+It is also possible to do something for multiple reasons at the same time. You can play many different games simultaneously. You can play your own game which is compatible with the games that others play. This is of course, the meta-game: how to develop a framework for playing games with others in beneficial ways, a framework that enables expanding the range of movement.
